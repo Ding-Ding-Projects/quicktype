@@ -301,3 +301,9 @@ FIXTURE=golang npm run test:fixtures
 FIXTURE=swift npm run test:fixtures -- pokedex.json
 FIXTURE=swift npm run test:fixtures -- test/inputs/json/samples
 ```
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `ADDITIONAL-TERMS.md`.
